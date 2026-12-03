@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-dk-public-it",
+  "version": "0.1.0",
+  "description": "dk-public-it -- one supplier or public IT system name, traced across EU and Danish procurement and the Folketing's questions (fleet #5415).",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-dk-public-it": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "dk-public-it"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-dk-public-it.git"
+  },
+  "mcpName": "io.github.pipeworx-io/dk-public-it",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "dk-public-it",
+    "gatewaySlug": "dk-public-it",
+    "sourceHash": "v1-faf0ec78223d09ec4c4fab11448e6d3fb44b15e2ebc9f3c4d87a3bfad8d950da",
+    "sourceCommit": "9c1967553742484d141b1aa8654d86ae01011855"
+  }
+}

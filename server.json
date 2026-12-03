@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/dk-public-it",
+  "title": "Dk Public It",
+  "description": "dk-public-it -- one supplier or public IT system name, traced across EU and Danish procurement and…",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/dk-public-it",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-dk-public-it",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/dk-public-it/mcp"
+    }
+  ]
+}
